@@ -1,0 +1,97 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+#heading1{
+    height : 50px;
+    background-color : rgb(54, 144, 73);
+    color : white;
+    text-align : center;
+    display : flex;
+    flex-wrap: nowrap;
+    justify-content : center;
+    align-items : center;
+    margin-bottom : 20px;
+}
+.main-section{
+    height : 50vmin;
+    display : flex;
+    justify-content :space-around;
+}
+#image1{
+    height : 300px;
+    width : 300px;
+    /* border : 2px solid black; */
+    border-radius : 50%;
+    background-image:url("images/rock.png");
+    background-size: cover;
+    background-position: 50% 20%;
+}
+#image2{
+    height : 300px;
+    width : 300px; 
+    /* border : 2px solid black; */
+    border-radius : 50%;
+    background-image:url("images/paper.png");
+    background-size: cover;
+    background-position: 50% 20%;
+}
+#image3{
+    height : 300px;
+    width : 300px;
+    /* border : 2px solid black; */
+    border-radius : 50%;
+    background-image:url("images/scissors.png");
+    background-size: cover;
+    background-position: 50% 20%;
+}
+#para{
+    height:30px;
+    display:flex;
+    justify-content:space-evenly;
+    font-size:20px;
+    text-align:center;
+    font-weight:500;
+}
+#not1{
+    width:100px;
+}
+#not2{
+    width:500px;
+}
+.score-board{
+    display:flex;
+    justify-content:center;
+}
+.score{
+    font-size:30px;
+    margin:20px;
+    
+}
+#user-score{
+    margin:25px;
+}
+#comp-score{
+    margin:25px;
+}
+.msg-container{
+    font-size:30px;
+    display : flex;
+    justify-content : center;
+}
+#msg{
+    height:50px;
+    border-radius:1rem;
+    background-color:black;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.choice{
+    border:none;
+}
+.choice:hover{
+    cursor:pointer;
+    border: 5px solid black;
+}
